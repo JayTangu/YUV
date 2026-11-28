@@ -2,25 +2,30 @@
 
 Windows 本機 Python CLI 專案。依 `HW2_YUV_subsampling.ppt` 的完整正逆矩陣，以及 `Raw_Data_Format.pdf` 的 Sequential RAW／數值輸出格式實作。NumPy 自行計算轉換、取樣、插值及量化；Pillow 僅做一般圖檔 I/O、輸入裁切縮放與自製測試圖；Matplotlib 負責繪圖。
 
-## 安裝與快速執行
+**第一次從 GitHub 下載，請先看 [使用須知（Windows CMD）](USAGE.md)**，包含安裝、放圖位置、執行、輸出位置及常見問題。老師的兩份 RAW 不包含在 GitHub；可先跑內附 PNG 確認環境正常。
 
-在本專案根目錄 `YUV` 開啟 PowerShell。需要 Python 3.11 或 3.12；本次使用 Windows、Python 3.12.2。初次安裝套件需要網路，資料已備妥後執行實驗不需要網路。
+## 安裝與快速執行（CMD）
 
-```powershell
+先準備 Python 3.12 與 Git，或改用 GitHub Download ZIP 解壓後進入專案根目錄。安裝細節見使用須知。本次驗證環境為 Windows、Python 3.12.2。
+
+```bat
+git clone https://github.com/JayTangu/YUV.git
+cd YUV
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m pytest -q
-.\.venv\Scripts\python.exe main.py batch --manifest data/manifest.json --suite basic --roi 192 192 128 128 --out outputs
-.\.venv\Scripts\python.exe tools/verify_outputs.py --out outputs
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe main.py single --input data/extra/color_pattern.png --factor 2 --out outputs/single/color_pattern
+start "" "outputs\single\color_pattern\overview.png"
 ```
 
-不必啟用虛擬環境，因此不受 PowerShell `Activate.ps1` 執行原則影響。如果已啟用，可將後續 `.\.venv\Scripts\python.exe` 簡寫成 `python`。要使用本次實際驗證的完整套件版本，請使用 Python 3.12，並將安裝參數改為 `-r requirements-lock.txt`。
+使用 Download ZIP 時略過 `git clone`，用 `cd /d "解壓後的實際路徑"` 進入含 `main.py` 的資料夾。一般自己的圖放在 `data/extra/`，老師 RAW 放在 `data/required/`；`--out` 決定輸出位置，程式會自動建立資料夾。
+
+不必啟用虛擬環境；以下既有 PowerShell 範例的 `.\.venv\Scripts\python.exe` 也可在 CMD 使用。要使用本次實際驗證的完整套件版本，請使用 Python 3.12，並將安裝參數改為 `-r requirements-lock.txt`。
 
 若終端機中文顯示異常，可在 PowerShell 執行 `$env:PYTHONIOENCODING='utf-8'`，並使用支援 UTF-8 的終端機。所有 JSON、CSV 與文件都使用 UTF-8。繪圖使用 Agg，不需要桌面 GUI；快取存於 `.mplconfig/`。
 
 ## 輸入資料與 RAW 格式
 
-指定 `lena.raw`、`baboon.raw` **均已存在**，根目錄原件保留，`data/required/` 是逐位元副本；沒有以合成圖或其他照片替代。各檔 786432 bytes，512×512、無 header、unsigned 8-bit。
+本機驗收時已取得指定 `lena.raw`、`baboon.raw`，並保留原件與 `data/required/` 逐位元副本；沒有以合成圖或其他照片替代。**GitHub 不包含這兩份 RAW，下載專案後請自行取得並放入 `data/required/`。** 各檔 786432 bytes，512×512、無 header、unsigned 8-bit。
 
 `Raw_Data_Format.pdf` 第 2 頁指定 **Sequential RGB**：先依 raster scan 存完整 R，再完整 G、最後完整 B；程式名稱是 **`rgb-planar`**。兩份 RAW 以此方式讀入後，均與作業 PPT 第 4 頁內嵌 PNG 逐像素一致。大小正確本身不足以判定排列。
 
