@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "experiments_verified": 68,
+  "numbered_pngs_verified": 680,
+  "all_pngs_decoded": 1360,
+  "checks": [
+    "source hashes",
+    "dimensions",
+    "PNG pixel values",
+    "gray RAW bytes",
+    "Sequential RGB round-trip",
+    "all UV text values and three decimals",
+    "metadata and CSV metrics",
+    "ROI/overview existence"
+  ]
+}

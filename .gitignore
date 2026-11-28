@@ -1,0 +1,55 @@
+# Python 虛擬環境、快取與測試暫存
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.mplconfig/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# 本機設定與作業系統暫存
+.env
+.env.*
+!.env.example
+!.env.sample
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.bak
+~$*
+
+# 老師提供的原始資料、講義與安裝程式：本機保留，不納入原始碼倉庫
+*.raw
+/HW2_YUV_subsampling.ppt
+/Raw_Data_Format.pdf
+/Irfanview456/
+*.exe
+*.msi
+
+# 大量可重新產生的實驗輸出
+/outputs/
+
+# 報告只保留 Markdown、數據表、精選圖與小型驗收摘要
+# 不上傳數百 MB 的逐組 PNG、RAW、TXT、metadata 與執行紀錄
+/report_results/*
+!/report_results/*.md
+!/report_results/metrics.csv
+!/report_results/figures.json
+!/report_results/verification.json
+!/report_results/report_audit.json
+!/report_results/tables/
+/report_results/tables/*
+!/report_results/tables/*.csv
+!/report_results/selected_figures/
+/report_results/selected_figures/*
+!/report_results/selected_figures/*.png

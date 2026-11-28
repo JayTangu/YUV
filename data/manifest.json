@@ -1,0 +1,34 @@
+{
+  "description": "Paths are relative to this manifest. Target dimensions: 512x512.",
+  "images": [
+    {
+      "id": "lena", "path": "required/lena.raw", "width": 512, "height": 512,
+      "raw_layout": "rgb-planar", "required": true,
+      "source": "老師提供的根目錄 lena.raw 原件之逐位元副本；Raw_Data_Format.pdf p.2 Sequential RGB；與投影片內嵌 Lena 圖逐像素一致",
+      "license": "課堂提供，僅供本作業使用，未宣稱擁有再散布權",
+      "sha256": "0d150995af5775e702006449c7ca56ea03bd615fc5e51097cde355a6cb095127"
+    },
+    {
+      "id": "baboon", "path": "required/baboon.raw", "width": 512, "height": 512,
+      "raw_layout": "rgb-planar", "required": true,
+      "source": "老師提供的根目錄 baboon.raw 原件之逐位元副本；Raw_Data_Format.pdf p.2 Sequential RGB；與投影片內嵌 Baboon 圖逐像素一致",
+      "license": "課堂提供，僅供本作業使用，未宣稱擁有再散布權",
+      "sha256": "8a7587978504bdbe7bedca36cde4356587d2a9250be49f05649c785652892b59"
+    },
+    {
+      "id": "natural", "path": "extra/natural.png", "width": 512, "height": 512,
+      "raw_layout": null, "required": false,
+      "source": "NASA Earth Observatory, Blue Marble 2002，天然地表/雲層衛星合成影像（非單次曝光照片）；https://science.nasa.gov/resource/blue-marble-2002/",
+      "license": "NASA 教育及資訊用途，註明來源；https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "original_path": "extra/nasa_blue_marble_original.jpg",
+      "download_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/1/1-bluemarble_west-1.jpg?fit=clip&h=1024&w=1024",
+      "preparation": "tools/prepare_extra.py：EXIF transpose、中心等比例裁切、LANCZOS 至 512x512；保留下載原件"
+    },
+    {
+      "id": "color_pattern", "path": "extra/color_pattern.png", "width": 512, "height": 512,
+      "raw_layout": null, "required": false,
+      "source": "本專案 tools/prepare_extra.py 程式自製；1/2/4/8 px 近似等亮度紅綠條紋、漸層與彩色文字；非老師指定資料",
+      "license": "本專案自製實驗圖，允許作業及教學使用"
+    }
+  ]
+}

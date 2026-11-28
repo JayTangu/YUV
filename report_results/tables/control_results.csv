@@ -1,0 +1,5 @@
+image_id,experiment,factor,uv_h,uv_w,down_method,up_method,bits,mse,psnr_db,mae,uv_mae_u,uv_mae_v,sample_count,sample_ratio,estimated_bits
+lena,baseline,1,512,512,average,nearest,,0.0,inf,0.0,0.0,0.0,786432,1.0,6291456
+baboon,baseline,1,512,512,average,nearest,,0.0,inf,0.0,0.0,0.0,786432,1.0,6291456
+natural,baseline,1,512,512,average,nearest,,0.0,inf,0.0,0.0,0.0,786432,1.0,6291456
+color_pattern,baseline,1,512,512,average,nearest,,0.10273996988932292,58.01340926761107,0.10273996988932292,0.0,0.0,786432,1.0,6291456

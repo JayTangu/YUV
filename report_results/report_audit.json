@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "saved_png_metrics_verified": 68,
+  "unchanged_y_all_runs": true,
+  "unchanged_core_inputs_and_old_indexes": true,
+  "independent_rgb_difference_checks": 68,
+  "cross_group_controls_equal": true,
+  "report_figures_verified": 19,
+  "markdown_local_links_verified": 91,
+  "report_numeric_tables_match_csv": true,
+  "chart_data_match_csv": true,
+  "all_final_pngs_decoded": 1360
+}

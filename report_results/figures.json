@@ -1,0 +1,154 @@
+[
+  {
+    "number": 8,
+    "title": "Lena基本實作十圖",
+    "path": "selected_figures/fig_08.png",
+    "source": "basic/lena/overview.png",
+    "section": "1. 基本實作結果",
+    "params": "lena；k=2，UV=256²，average/nearest，bits=None；灰階固定 0–255。"
+  },
+  {
+    "number": 9,
+    "title": "Baboon基本實作十圖",
+    "path": "selected_figures/fig_09.png",
+    "source": "basic/baboon/overview.png",
+    "section": "1. 基本實作結果",
+    "params": "baboon；k=2，UV=256²，average/nearest，bits=None；灰階固定 0–255。"
+  },
+  {
+    "number": 10,
+    "title": "自然色地球基本實作十圖",
+    "path": "selected_figures/fig_10.png",
+    "source": "basic/natural/overview.png",
+    "section": "1. 基本實作結果",
+    "params": "natural；k=2，UV=256²，average/nearest，bits=None；灰階固定 0–255。"
+  },
+  {
+    "number": 11,
+    "title": "高色差圖案基本實作十圖",
+    "path": "selected_figures/fig_11.png",
+    "source": "basic/color_pattern/overview.png",
+    "section": "1. 基本實作結果",
+    "params": "color_pattern；k=2，UV=256²，average/nearest，bits=None；灰階固定 0–255。"
+  },
+  {
+    "number": 12,
+    "title": "四張影像基本組重建及差異比較",
+    "path": "selected_figures/fig_12.png",
+    "source": "comparisons/basic_all.png",
+    "section": "1. 基本實作結果",
+    "params": "四圖；k=2；average/nearest；無量化；灰階差異固定×8。"
+  },
+  {
+    "number": 13,
+    "title": "實驗 A：MSE 與 PSNR 曲線",
+    "path": "selected_figures/fig_13.png",
+    "source": "charts/A_quality.png",
+    "section": "2. 實驗 A：降低取樣解析度",
+    "params": "四圖；k=1/2/4/8/16；average/nearest；無量化；MSE symlog 軸。"
+  },
+  {
+    "number": 14,
+    "title": "實驗 A：理論樣本量與品質",
+    "path": "selected_figures/fig_14.png",
+    "source": "charts/A_storage_quality.png",
+    "section": "2. 實驗 A：降低取樣解析度",
+    "params": "四圖；與前圖相同；橫軸為理論樣本量百分比，非實際檔案大小。"
+  },
+  {
+    "number": 15,
+    "title": "實驗 A：Baboon 解析度比較",
+    "path": "selected_figures/fig_15.png",
+    "source": "comparisons/baboon_A.png",
+    "section": "2. 實驗 A：降低取樣解析度",
+    "params": "Baboon 原圖及 k=1/2/4/8/16；average/nearest；無量化。"
+  },
+  {
+    "number": 16,
+    "title": "實驗 A：高色差圖案解析度比較",
+    "path": "selected_figures/fig_16.png",
+    "source": "comparisons/color_pattern_A.png",
+    "section": "2. 實驗 A：降低取樣解析度",
+    "params": "高色差圖案原圖及 k=1/2/4/8/16；average/nearest；無量化。"
+  },
+  {
+    "number": 17,
+    "title": "實驗 B：量化位元數與品質",
+    "path": "selected_figures/fig_17.png",
+    "source": "charts/B_quality.png",
+    "section": "3. 實驗 B：降低量化級數",
+    "params": "四圖；k=2；average/nearest；bits=None/8/6/4/2；MSE symlog 軸。"
+  },
+  {
+    "number": 18,
+    "title": "實驗 B：自然色地球量化比較",
+    "path": "selected_figures/fig_18.png",
+    "source": "comparisons/natural_B.png",
+    "section": "3. 實驗 B：降低量化級數",
+    "params": "natural 原圖及不量化/8/6/4/2 bits；UV=256²；average/nearest。"
+  },
+  {
+    "number": 19,
+    "title": "實驗 B：自然色地球局部比較",
+    "path": "selected_figures/fig_19.png",
+    "source": "comparisons/natural_B_ROI.png",
+    "section": "3. 實驗 B：降低量化級數",
+    "params": "前圖相同參數；ROI=(192,192,128,128)，nearest 顯示放大4倍。"
+  },
+  {
+    "number": 20,
+    "title": "實驗 C：UV 256² 放大方式比較",
+    "path": "selected_figures/fig_20.png",
+    "source": "comparisons/C_2_all.png",
+    "section": "4. 實驗 C：比較放大方式",
+    "params": "四圖；k=2；average；nearest/bilinear；無量化；差異×8。"
+  },
+  {
+    "number": 21,
+    "title": "實驗 C：UV 256² 局部比較",
+    "path": "selected_figures/fig_21.png",
+    "source": "comparisons/C_2_ROI_all.png",
+    "section": "4. 實驗 C：比較放大方式",
+    "params": "同前圖；各圖固定128² ROI，nearest 顯示放大4倍；座標見共同條件。"
+  },
+  {
+    "number": 22,
+    "title": "實驗 C：UV 64² 放大方式比較",
+    "path": "selected_figures/fig_22.png",
+    "source": "comparisons/C_8_all.png",
+    "section": "4. 實驗 C：比較放大方式",
+    "params": "四圖；k=8；average；nearest/bilinear；無量化；差異×8。"
+  },
+  {
+    "number": 23,
+    "title": "實驗 D：UV 256² 取樣方式比較",
+    "path": "selected_figures/fig_23.png",
+    "source": "comparisons/D_2_all.png",
+    "section": "5. 實驗 D：比較取樣方式",
+    "params": "四圖；k=2；average/point（左上角）；nearest；無量化；差異×8。"
+  },
+  {
+    "number": 24,
+    "title": "實驗 D：UV 256² 局部比較",
+    "path": "selected_figures/fig_24.png",
+    "source": "comparisons/D_2_ROI_all.png",
+    "section": "5. 實驗 D：比較取樣方式",
+    "params": "同前圖；各圖固定128² ROI，nearest 顯示放大4倍；座標見共同條件。"
+  },
+  {
+    "number": 25,
+    "title": "實驗 D：UV 64² 取樣方式比較",
+    "path": "selected_figures/fig_25.png",
+    "source": "comparisons/D_8_all.png",
+    "section": "5. 實驗 D：比較取樣方式",
+    "params": "四圖；k=8；average/point（左上角）；nearest；無量化；差異×8。"
+  },
+  {
+    "number": 26,
+    "title": "實驗 D：高色差圖案 UV 分量",
+    "path": "selected_figures/fig_26.png",
+    "source": "comparisons/D_pattern_UV.png",
+    "section": "5. 實驗 D：比較取樣方式",
+    "params": "color_pattern；原始UV 512²、average/point之UV 256²；固定0–255灰階。"
+  }
+]
